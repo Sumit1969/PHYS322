@@ -1,58 +1,88 @@
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f7f7f7;
-  color: #222;
-  line-height: 1.6;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  background-color: #f4f5f7;
+  color: #262626;
+  line-height: 1.7;
 }
 
 main {
-  max-width: 800px;
-  margin: 60px auto;
-  padding: 40px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 780px;
+  margin: 64px auto;
+  padding: 48px 56px;
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+h1,
+h2 {
+  line-height: 1.2;
 }
 
 h1 {
-  font-size: 2.4rem;
-  margin-bottom: 8px;
-  color: #8b0000;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0 0 10px;
+  color: #7a1515;
 }
 
 h2 {
-  margin-top: 40px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid #ddd;
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 44px 0 20px;
+  padding-bottom: 10px;
+  color: #333;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 p {
-  margin: 8px 0 16px;
+  margin: 0 0 18px;
 }
 
 a {
-  color: #8b0000;
-  text-decoration: none;
+  color: #7a1515;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 a:hover {
-  text-decoration: underline;
+  color: #a02020;
+  text-decoration-color: currentColor;
 }
 
 ul {
-  padding-left: 22px;
+  padding-left: 24px;
+  margin: 12px 0 20px;
 }
 
 li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
+  padding-left: 4px;
 }
 
 .course-info {
-  color: #555;
-  margin-bottom: 30px;
+  color: #6b6b6b;
+  font-size: 0.95rem;
+  margin-bottom: 36px;
 }
 
 .section {
-  margin-top: 35px;
+  margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+  main {
+    margin: 20px;
+    padding: 30px 24px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
 }
